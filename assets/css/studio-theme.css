@@ -1,0 +1,133 @@
+/* Violet Atelier — a warm editorial design with an accessible night palette. */
+:root, :root[data-theme="light"] {
+  --bg: #faf7f2;
+  --bg-alt: #f0eaf4;
+  --surface: #ffffff;
+  --surface-2: #efe6f7;
+  --line: #e1d8e5;
+  --line-strong: #ae94bc;
+  --text: #30243c;
+  --muted: #675970;
+  --clay: #754095;
+  --clay-ink: #71358e;
+  --water: #754095;
+  --water-ink: #71358e;
+  --earth: #995421;
+  --ok: #286b55;
+  --ok-ink: #286b55;
+  --on-accent: #ffffff;
+  --plate: #eee7f2;
+  --glass-shadow: 0 16px 38px rgba(66, 39, 82, .06);
+  --display: Georgia, 'Times New Roman', serif;
+}
+:root[data-theme="dark"] {
+  --bg: #1c1624;
+  --bg-alt: #251c30;
+  --surface: #30253d;
+  --surface-2: #3c2e4e;
+  --line: #52415f;
+  --line-strong: #9d7eb0;
+  --text: #f5eef9;
+  --muted: #cbbcd6;
+  --clay: #d7b2f3;
+  --clay-ink: #d7b2f3;
+  --water: #d7b2f3;
+  --water-ink: #d7b2f3;
+  --earth: #f6bc8f;
+  --ok: #9bdbc1;
+  --ok-ink: #9bdbc1;
+  --on-accent: #25152f;
+  --plate: #251c30;
+}
+body { line-height: 1.8; }
+.site-header { background: var(--bg); border-bottom-color: var(--line); box-shadow: none; }
+.brand-mark { border-radius: 50%; }
+.brand-type strong { font-family: var(--sans); letter-spacing: -.03em; }
+.button, .theme-toggle, .presentation-toggle, .share-button, .menu-toggle { border-radius: 999px; }
+.hero { background: radial-gradient(ellipse at 50% 0%,var(--surface-2),transparent 68%); }
+.hero-inner {
+  display: flex !important;
+  flex-direction: column !important;
+  grid-template-columns: none !important;
+  gap: 48px !important;
+  align-items: center !important;
+  padding-block: 64px !important;
+}
+.hero-copy { max-width: 1000px; width: 100%; text-align: center; }
+.hero .eyebrow { border: 1px solid var(--line); background: transparent; color: var(--muted); font-size: 11px; }
+.hero h1 { font-family: var(--display); font-size: clamp(54px,7.6vw,104px); line-height: .99; letter-spacing: -.055em; font-weight: 400; }
+.hero-accent { font-weight: 400; }
+.h1-sub { max-width: 640px; margin: 26px auto 0; font-family: var(--sans); font-size: 20px; letter-spacing: -.02em; font-weight: 500; line-height: 1.5; }
+.hero-lede { max-width: 740px; margin: 24px auto; font-size: 15px; line-height: 1.9; }
+.hero-actions { justify-content: center; gap: 10px; }
+.hero-actions .button { padding: 12px 22px; font-size: 14px; }
+.hero-team-summary { max-width: 740px; margin: 24px auto 0; text-align: left; border-block: 1px solid var(--line); padding: 12px 0; }
+.hero-team-summary summary { text-align: center; color: var(--clay-ink); font-size: 13px; cursor: pointer; }
+.hero-team-summary[open] { padding-bottom: 18px; }
+.hero-visual-card { display: grid; grid-template-columns: minmax(0,1.55fr) minmax(0,1fr); width: 100%; max-width: 1050px; border-radius: 26px; }
+.hvc-header { grid-column: 1 / -1; padding: 18px 26px; }
+.hvc-image-wrap { grid-column: 1; grid-row: 2 / 4; margin: 0 0 20px 20px; border-radius: 16px; }
+.hvc-img { height: 360px; object-position: center; }
+.hvc-metrics { display: flex; flex-direction: column; justify-content: center; margin-top: 0; padding: 24px 30px; gap: 18px; border-top: 0; }
+.hvc-metric { flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+.hvm-val { font-size: 32px; font-weight: 400; white-space: nowrap; }
+.hvm-label { font-size: 12px; text-align: right; }
+.hvc-footer-note { padding: 20px 30px; font-size: 12px; }
+.hvc-overlay-badge { border-radius: 10px; }
+.section { padding-block: 80px; }
+.title-block { display: flex; gap: 20px; align-items: center; }
+.title-block h2 { font-family: var(--display); font-weight: 400; letter-spacing: -.035em; font-size: clamp(32px,4vw,48px); }
+.section-number { border-radius: 50%; min-width: 64px; min-height: 64px; padding: 12px; background: var(--surface-2); border: 0; }
+.section-number .tb-label { font-size: 9px; }
+.prose { max-width: 78ch; }
+.subhead { font-weight: 400; }
+.table-wrap { border-radius: 18px; }
+.compare-table th, .compare-table td { padding: 18px; }
+.note-block, .cad-datum-panel, .cad-comp-card, .gallery-item, .student-card, .test-grid article { border-radius: 20px; }
+.cad-comp-card { padding: 24px; }
+.ccc-title-wrap h4 { font-family: var(--sans); font-weight: 700; }
+.std-content { padding-block: 18px; }
+.std-badge { font-size: 10px; }
+.std-btn-next { border-radius: 999px; }
+.site-footer { background: var(--bg-alt); border-top: 1px solid var(--line); }
+.site-footer strong { font-family: var(--display); font-size: 23px; font-weight: 400; }
+.sim-panel, .sim-grid, .sim-block, .sim-control-row { min-width: 0; }
+.sim-input-pair { display: grid; grid-template-columns: minmax(0,1fr) 74px auto; gap: 8px; align-items: center; min-width: 0; }
+.sim-input-pair input[type="range"] { width: 100%; min-width: 0; }
+.sim-input-pair input[type="number"] { width: 74px; max-width: 100%; min-width: 0; }
+.sim-input-pair:not(:has(input[type="range"])) { display: flex; flex-wrap: wrap; }
+.sim-unit { white-space: nowrap; }
+.sim-output { min-width: 0; }
+.sim-block { border-radius: 14px; }
+@media (max-width: 700px) {
+  .hero-inner { padding-block: 38px !important; gap: 30px !important; }
+  .hero h1 { font-size: clamp(50px,11.8vw,78px); }
+  .h1-sub { font-size: 18px; }
+  .hero-lede { font-size: 14px; }
+  .hero .eyebrow { font-size: 9px; line-height: 1.6; }
+  .hero-actions .button { padding: 10px 15px; font-size: 12px; }
+  .hero-visual-card { display: block; border-radius: 20px; }
+  .hvc-header { padding: 16px; font-size: 9px; }
+  .hvc-image-wrap { margin: 0 14px; }
+  .hvc-img { height: 260px; }
+  .hvc-metrics { gap: 12px; padding: 20px; }
+  .hvm-val { font-size: 27px; }
+  .hvc-footer-note { padding: 16px 20px; }
+  .section { padding-block: 56px; }
+  .title-block { gap: 14px; }
+  .title-block h2 { font-size: 31px; }
+  .section-number { min-width: 50px; width: 50px; min-height: 50px; font-size: 17px; }
+  .sim-panel { padding: 14px; }
+  .sim-block { padding: 14px; }
+  .sim-input-pair { grid-template-columns: minmax(0,1fr) 65px auto; gap: 6px; }
+  .sim-input-pair input[type="number"] { width: 65px; }
+  .sim-unit { font-size: 11px; }
+  .sim-block-title { overflow-wrap: anywhere; }
+  .sim-outputs { display: flex; flex-wrap: wrap; }
+  .sim-explain { overflow-wrap: anywhere; }
+}
+@media print {
+  .hero-team-summary { display: block; }
+  .hero-team-summary > * { display: block; }
+  .hero-visual-card { break-inside: avoid; }
+}

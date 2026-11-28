@@ -1,0 +1,47 @@
+/* Matching editorial poster theme; original print geometry is retained. */
+:root {
+  --bg: #edf2f9;
+  --card-bg: #ffffff;
+  --card-border: #d6dfec;
+  --primary: #245bdb;
+  --primary-glow: rgba(36,91,219,.12);
+  --accent: #245bdb;
+  --amber: #9a4a0b;
+  --text: #172640;
+  --text-muted: #4c607b;
+  --header-bg: #ffffff;
+}
+body { background: var(--bg); }
+.top-actions { background: #ffffff; border-color: var(--card-border); flex-wrap: wrap; gap: 12px; }
+.poster-canvas { background: #f7f9fc; border: 1px solid var(--card-border); border-radius: 20px; box-shadow: 0 24px 70px rgba(23,38,64,.12); }
+.poster-header { background: #172640; border-bottom: 4px solid var(--primary); }
+.group-badge { background: #245bdb; border-color: #91b9ff; box-shadow: none; }
+.group-badge .g-sub { color: #e4edff; }
+.project-banner h1 { background: none; -webkit-text-fill-color: #ffffff; color: #ffffff; text-transform: none; letter-spacing: -.04em; }
+.project-banner .subtitle { color: #c9d9ef; }
+.section-card { background: var(--card-bg); border-color: var(--card-border); box-shadow: 0 4px 18px rgba(23,38,64,.04); }
+.card-head { background: #e9eff9; border-bottom-color: var(--card-border); }
+.card-head h2 { color: var(--text); }
+.card-content, .card-content p, .card-content li { color: var(--text-muted); }
+.card-content strong { color: var(--text); }
+.item-block, .item-block.green, .item-block.amber { background: #f0f4fb; border-color: var(--card-border); }
+.item-block h3, .item-block.green h3 { color: var(--primary); }
+.spec-table th { color: var(--text); background: #e9eff9; }
+.spec-table td { color: var(--text-muted); border-color: var(--card-border); }
+.btn-primary { color: #ffffff; }
+.btn-secondary { color: var(--text); border-color: var(--card-border); background: #f7f9fc; }
+.note { color: var(--text-muted); }
+.qr-container { background: #e9eff9; border-color: var(--card-border); }
+.qr-details { color: var(--text); }
+@media (max-width: 700px) {
+  body { padding: 12px; }
+  .poster-header { padding: 20px; }
+  .header-top, .header-branding { flex-wrap: wrap; gap: 16px; }
+  .people-row, .poster-body { display: grid; grid-template-columns: 1fr; }
+  .project-banner h1 { font-size: 26px; }
+  .top-actions, .btn-group { flex-wrap: wrap; }
+}
+@media print {
+  .poster-canvas { border: 0; border-radius: 0; box-shadow: none; }
+  .section-card { box-shadow: none; }
+}

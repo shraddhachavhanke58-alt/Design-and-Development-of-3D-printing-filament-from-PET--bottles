@@ -1,0 +1,21 @@
+/* Violet Atelier poster palette. */
+:root { --bg: #faf7f2; --card-bg: #ffffff; --card-border: #e1d8e5; --primary: #754095; --primary-glow: rgba(117,64,149,.12); --accent: #754095; --amber: #995421; --text: #30243c; --text-muted: #675970; }
+.poster-canvas { background: #faf7f2; border-color: #e1d8e5; }
+.poster-header { background: #382647; border-bottom-color: #bf99d2; }
+.group-badge { background: #754095; border-color: #bf99d2; }
+.project-banner h1 { font-family: Georgia, serif; text-transform: none; letter-spacing: -.03em; font-weight: 400; font-size: 34px; }
+.card-head, .spec-table th, .qr-container { background: #efe6f7; }
+.item-block, .item-block.green, .item-block.amber { background: #faf7fc; }
+.item-block h4 { color: #71358e !important; }
+.qr-details a { color: #71358e; overflow-wrap: anywhere; }
+.qr-details { min-width: 0; }
+.qr-container { flex-wrap: wrap; }
+.section-card { border-radius: 16px; }
+.card-head h2 { font-family: Georgia, serif; font-weight: 400; }
+.num-badge { background: #754095; color: #ffffff; }
+.person-role-tag { color: #e1b9fc; }
+.person-name { color: #ffffff; }
+.person-prn { color: #d5c7df; }
+.btn-primary { background: #754095; color: #ffffff; }
+.btn-secondary { background: #faf7f2; border-color: #e1d8e5; }
+@media (max-width:700px) { .project-banner h1 { font-size: 28px; } }
